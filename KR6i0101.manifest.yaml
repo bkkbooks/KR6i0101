@@ -1,0 +1,251 @@
+canonical_identifier: bkk:krp/KR6i0101/v1
+canonical_location: https://kanripo.org/bkk/KR6i0101/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 維摩經略疏
+  identifiers:
+    alt_id:
+    - X19n0343
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X19/X19n0343.xml
+    old_id: X19n0343
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0101_000.yaml, hash: 'sha256:f52dee823996818fe28d413e9d4ba59c12c886cb17c889dd683cf949435362fa'}
+  - {seq: 1, filename: KR6i0101_001.yaml, hash: 'sha256:aab922fa2ac1b85babd47f389a581e5ada8420bed7499ebdb133a493c09d0069'}
+  - {seq: 2, filename: KR6i0101_002.yaml, hash: 'sha256:2ac9c3b85c97857e4bc65b0f4e3f09fe8c8bb6b5fb0fc4dedd94dccae9194e73'}
+  - {seq: 3, filename: KR6i0101_003.yaml, hash: 'sha256:4443a85d981563ccbb2b5dc2da859323c805c6da0ba21dbfafe238dabf5a8c61'}
+  - {seq: 4, filename: KR6i0101_004.yaml, hash: 'sha256:beb90f918208b54ad69e809f64f776724ff44c5941dd5e4580144895bcb5dc15'}
+  - {seq: 5, filename: KR6i0101_005.yaml, hash: 'sha256:7fc44d3a9b54b57d313608ceb676447c38b7619940312ae862103f7d1c6cba94'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0101_000.markers.yaml, hash: 'sha256:031d79f0bbcb66fcb9e8e0a76d9a7b002b296a726ac022b11f2948c1977a6542'}
+  - {seq: 1, role: markers, filename: assets/KR6i0101_001.markers.yaml, hash: 'sha256:1e4946d726c79dd495f8fe6aea9ccc0b17f68e0820fafd3c9e4efee5c1a3e0c7'}
+  - {seq: 2, role: markers, filename: assets/KR6i0101_002.markers.yaml, hash: 'sha256:b0b43cc251e8ec91c717a9b0ad22183758303cc48bd03fce5138260adc4f0424'}
+  - {seq: 3, role: markers, filename: assets/KR6i0101_003.markers.yaml, hash: 'sha256:1b4213d99253b6d31dc856b80baf1a05b72a25d99bf29ba9a004c63ceb7ddfc1'}
+  - {seq: 4, role: markers, filename: assets/KR6i0101_004.markers.yaml, hash: 'sha256:b5fa2e8c1e08aad3b95dab536a75bf0a573524d49432dd74ffc3eda2f622d37e'}
+  - {seq: 5, role: markers, filename: assets/KR6i0101_005.markers.yaml, hash: 'sha256:bfe02ded7ec1e174da4501dc88d2cb29ff058ad71cd9d9e5b7e6336b6670d09c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6i0101_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 343-A 維摩詰所說經疏敘例
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6i0101_X_000-mulu-2
+    span:
+    - front
+    - 1655
+    - 1655
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0101_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 15910
+  label: 維摩詰所說經亦名不可思議解脫經疏第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0101_X_001-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 佛國品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0101_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 22977
+  label: 維摩經疏第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0101_X_002-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 方便品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0101_X_002-mulu-2
+    span:
+    - body
+    - 4266
+    - 4266
+  label: 弟子品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0101_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 26779
+  label: 維摩經疏第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0101_X_003-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 菩薩品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0101_X_003-mulu-2
+    span:
+    - body
+    - 9097
+    - 9097
+  label: 文殊師利問疾品第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0101_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 23969
+  label: 維摩經疏第四原本此卷唯卷尾有疏題，發首無題，直安品。自今例上，故安題。
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0101_X_004-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 不思議品第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0101_X_004-mulu-2
+    span:
+    - body
+    - 6003
+    - 6003
+  label: 觀眾生品第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0101_X_004-mulu-3
+    span:
+    - body
+    - 17455
+    - 17455
+  label: 佛道品第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 22736
+  label: 維摩經疏第五原本此卷但尾有題，首直置品號如第四卷，今例上安題
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 入不二法門品第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-mulu-2
+    span:
+    - body
+    - 4891
+    - 4891
+  label: 香積佛品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-mulu-3
+    span:
+    - body
+    - 11127
+    - 11127
+  label: 菩薩行品第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-mulu-4
+    span:
+    - body
+    - 15502
+    - 15502
+  label: 見阿閦佛品第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-mulu-5
+    span:
+    - body
+    - 18761
+    - 18761
+  label: 法供養品第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0101_X_005-mulu-6
+    span:
+    - body
+    - 21147
+    - 21147
+  label: 囑累品第十四
+  type: mulu
+  level: 1
+hash: sha256:99d4d59158f485c4ef2357ce57708a42fdf12e3a142e7f96c2316bdb2ad01a45
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
