@@ -19,14 +19,14 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6i0101_000-X.yaml, hash: 'sha256:a82cb6783a59ec81ad4ad50c908a37806d066129c7cdc794483183adcddb4e17'}
+  - {seq: 0, filename: KR6i0101_000-X.yaml, hash: 'sha256:5f1142be125b928dbce2e5166dd4bc93789b32403a642e0b30e51b00fbcbbe75'}
   - {seq: 1, filename: KR6i0101_001-X.yaml, hash: 'sha256:06b47cb2389f118a9a8144e8e61fe5fcbb88dc5f1dffb857f946e6cf1c71d229'}
   - {seq: 2, filename: KR6i0101_002-X.yaml, hash: 'sha256:5e1e9f4df39c2c589235fd31f4bfb5e3b3e5d8287ef6e975485fc920d0ca1ee4'}
   - {seq: 3, filename: KR6i0101_003-X.yaml, hash: 'sha256:2e7cef6b9684a411bfab0c09bc347f3349089e15006c7a6bb95c5966e99c006f'}
   - {seq: 4, filename: KR6i0101_004-X.yaml, hash: 'sha256:5f2c1b39a5116d9f4c991fabf9d0b773d0f6da40d2377906654f594d0afe1fae'}
   - {seq: 5, filename: KR6i0101_005-X.yaml, hash: 'sha256:ea6c0c5e13699d86c4e93196daf9efc084db5a58f6659c310f15a909ded82b31'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0101_000-X.markers.yaml, hash: 'sha256:64f0162354d40fe84931b8c5816c48abece1a750fa20c65696ed6440d6d62e6d'}
+  - {seq: 0, role: markers, filename: assets/KR6i0101_000-X.markers.yaml, hash: 'sha256:cc5a43ab0d416a35375045093d67ff4a4676fcdecf76d5f59c693890420fe53f'}
   - {seq: 1, role: markers, filename: assets/KR6i0101_001-X.markers.yaml, hash: 'sha256:02a11cee378f65ecdb558a04f6c3d2ac7faa8f9459b8f809dbd1667833def33c'}
   - {seq: 2, role: markers, filename: assets/KR6i0101_002-X.markers.yaml, hash: 'sha256:c21671664854c6454e946fe1a537750431c98ccdd7a067ea07b9333217464e08'}
   - {seq: 3, role: markers, filename: assets/KR6i0101_003-X.markers.yaml, hash: 'sha256:8e109863b3807a2bf7be52d3ca4a21724036cb9dc7495ab8e7f325c4fc30942a'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0101_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 343-A 維摩詰所說經疏敘例
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0101_X_000-mulu-2
     span:
-    - front
+    - body
     - 1655
     - 1655
   label: 目次
@@ -243,4 +243,4 @@ table_of_contents:
   label: 囑累品第十四
   type: mulu
   level: 1
-hash: sha256:dfdfaa911a2ad01cf0a6d96e0574a36ecf6078bbb56b9bc0da3a8f3f258d90fe
+hash: sha256:faa19dfd28a8d9e404d2aee09f524ce8f94ef3635ed6485becc789a5fef3ae24

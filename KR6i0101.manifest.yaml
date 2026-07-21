@@ -21,14 +21,14 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6i0101_000.yaml, hash: 'sha256:49b91d68c7190122a049fb6ceb072b2c125e7365dc07a92679f4479fd5eed962'}
+  - {seq: 0, filename: KR6i0101_000.yaml, hash: 'sha256:29153cc6720fb12e9ed2e970ec53313e3df9cce5f401386f8a0545121f41cf14'}
   - {seq: 1, filename: KR6i0101_001.yaml, hash: 'sha256:209ab16f78e6d89536730bfdfa0b7b31a7ae91731ff31fc34a7e3d7b4ca9364f'}
   - {seq: 2, filename: KR6i0101_002.yaml, hash: 'sha256:74421749fad2e8f464f0292ec3e56b5f45b7770b2c97ced2eb28cb5d22242cb6'}
   - {seq: 3, filename: KR6i0101_003.yaml, hash: 'sha256:96c98cae09211b94572faad913c4d36ddf57fb178862eb1fa0779bdbe2bcdafd'}
   - {seq: 4, filename: KR6i0101_004.yaml, hash: 'sha256:1acca075f75155def112e239b568a639b9941a50640215b7acbeeed806a8aff3'}
   - {seq: 5, filename: KR6i0101_005.yaml, hash: 'sha256:5dda4b3e9eb7f8111981472c61899cb1f56b33c298625e40cbb9032134f33155'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0101_000.markers.yaml, hash: 'sha256:00d865a683ad5d73011f07023237cfc9d07b75d94e95d60426c318f1d15c4232'}
+  - {seq: 0, role: markers, filename: assets/KR6i0101_000.markers.yaml, hash: 'sha256:b94ca493c3cad01ea09dd5ee0b428a314d9bc8b5c3471b0c948bf1d71a120dc7'}
   - {seq: 1, role: markers, filename: assets/KR6i0101_001.markers.yaml, hash: 'sha256:f999fad972ccb55a1e9dcfed0cc71ba5fab0c628a7c55ff77ca8128e92da3f21'}
   - {seq: 2, role: markers, filename: assets/KR6i0101_002.markers.yaml, hash: 'sha256:3ca2aff68b188e59553e24469234338d3e942ab7faf99c4947261afe084a0650'}
   - {seq: 3, role: markers, filename: assets/KR6i0101_003.markers.yaml, hash: 'sha256:8b37f8ead2cd20f08d596914237540ec6ae33ad33b09a56eac2c67035cbce580'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0101_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 343-A 維摩詰所說經疏敘例
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0101_X_000-mulu-2
     span:
-    - front
+    - body
     - 1655
     - 1655
   label: 目次
@@ -245,7 +245,7 @@ table_of_contents:
   label: 囑累品第十四
   type: mulu
   level: 1
-hash: sha256:33c10fcd656fed7c9baacbd9b026f400e2de5dcb18232d0e473d095ec1ce07ac
+hash: sha256:01a74baffb3c2c2c6655e2f6656783faeccc0f499fd27766fe939b50e4e1cff4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
